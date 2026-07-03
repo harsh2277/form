@@ -18,7 +18,7 @@ export async function POST(request: Request) {
         subject: `Product Return Request: Order #${order_number}`,
         content: `Order Number: ${order_number}\nEmail: ${email}\nReason: ${reason}\nCondition: ${condition}\n\nAdditional Comments:\n${comments}`,
         hs_pipeline: '0',
-        hs_pipeline_stage: '3929880304' // Usually maps to "New" or the first stage in pipeline 0
+        hs_pipeline_stage: '1' // Usually maps to "New" or the first stage in pipeline 0
       }
     };
 
